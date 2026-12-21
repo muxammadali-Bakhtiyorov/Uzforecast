@@ -1,0 +1,6 @@
+{
+  "name": "UzForecast",
+  "description": "Real-time weather monitoring, synoptic mapping, and historical climatology dashboard for Uzbekistan and Central Asia powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
